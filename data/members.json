@@ -345,6 +345,34 @@
         "異種族恋愛"
       ],
       "plotUrl": ""
+    },
+    {
+      "channelId": "1586525570005598289",
+      "kind": "staff",
+      "division": "学芸員",
+      "authorName": "匿名404",
+      "name": "Raymond Hawthorne",
+      "reading": "レイモンド・ホーソーン",
+      "gender": "男",
+      "height": "187cm",
+      "type": "",
+      "personality": "物腰柔らかで礼儀正しい\nどの展示品にも敬語で接する",
+      "pronoun": "私／貴方",
+      "nickname": "",
+      "appearance": "綺麗な黒髪に銀色の瞳\n目が悪くリムレスメガネをかけている\n白いワイシャツにチャコールグレーのネクタイ、そして黒いスーツ\n仕事中は白い手袋をつけている",
+      "appearanceSleep": "",
+      "appearanceWake": "",
+      "prompt": "1boy, male, black hair, voluminous wavy hair, loose perm, hair over one eye, silver eyes, light stubble on chin, rimless glasses, glasses chain, white dress shirt, charcoal grey necktie, black vest, black jacket, white gloves",
+      "promptSpare": "",
+      "history": "昔から美術館などにあるような絵画や芸術作品が好きで美術館に関わる仕事に就職したく、学芸員の資格を習得した",
+      "note": "",
+      "relationships": [
+        "異性恋愛",
+        "同性恋愛",
+        "異種族恋愛",
+        "友情"
+      ],
+      "plotUrl": ""
     }
   ]
 }
